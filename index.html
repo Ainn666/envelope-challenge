@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Envelope Challenge Pro</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>💸 Envelope Challenge <span class="pro-badge">PRO</span></h1>
+      <p class="subtitle">Track your savings goals beautifully.</p>
+    </header>
+
+    <div class="card setup-card">
+      <div class="input-group">
+        <label for="count">Total Envelopes</label>
+        <input type="number" id="count" value="50" min="1">
+      </div>
+      
+      <div class="input-group">
+        <label for="maxAmount">Max Envelope Value (RM)</label>
+        <input type="number" id="maxAmount" value="50" min="1">
+      </div>
+
+      <div class="actions">
+        <button onclick="start(true)" class="btn btn-primary">Start New Challenge</button>
+        <button onclick="pickRandom()" id="randomBtn" class="btn btn-secondary">Pick Random 🎲</button>
+        <button onclick="resetAll()" class="btn btn-danger">Reset</button>
+      </div>
+    </div>
+
+    <div class="stats-container">
+      <div class="stat-box completed">
+        <span class="stat-label">Progress</span>
+        <span class="stat-value"><span id="done">0</span><span class="slash">/</span><span id="totalEnvelopes">0</span></span>
+      </div>
+      <div class="stat-box saved">
+        <span class="stat-label">Total Saved</span>
+        <span class="stat-value">RM <span id="total">0</span></span>
+      </div>
+      <div class="stat-box remaining">
+        <span class="stat-label">Remaining Balance</span>
+        <span class="stat-value">RM <span id="remaining">0</span></span>
+      </div>
+    </div>
+
+    <div class="progress-bar-container">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+
+    <div id="grid" class="grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
